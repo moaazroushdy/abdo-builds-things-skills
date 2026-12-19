@@ -23,3 +23,44 @@
 
 ## خطة تطبيق عند المالك
 قنواته (Everyday Mind/Closa) تأخذ مسار الكرتون بالكود وحساب التعادل؛ مكملاته تأخذ عيّنات الإعلان وPWA تذكير الجرعات وإعادة الشراء؛ وكل تجربة تتحول دليلًا وحاسبة. الخطة العملية بأسبوع واحد في [docs/money-playbook.md](docs/money-playbook.md).
+
+## خريطة التوزيع على ريبوز المالك (2026-12-19)
+
+وُزّعت المهارات على **34 ريبو** من أصل 38 (170 موضع مهارة)، كل ريبو بالمهارات المناسبة له فقط، في `skills/abdo-builds-things/` (أو `docs/skills/abdo-builds-things/` في shorts-studio/studio-stick-man-wow لأن `skills/` مولّدة)، مع قسم ربط في PIPELINE.md/README.md/AGENTS.md يحدد مرحلة البايبلاين لكل مهارة. المستبعد: awesome-claude-code-skills-daily (قائمة منتقاة بلا بايبلاين)، closa-research (شبه فارغ)، html-test-codes (تجارب HTML).
+
+| الريبو | مهارات | الكوميت |
+|---|---|---|
+| ads-legendary | 7: ai-ad-sample-outreach, revision-pricing-credits, guides-lead-magnet, content-money-math, agent-qc-before-delivery, model-benchmark-known-answer, design-system-from-reference | `1dc4dce458ec` |
+| animation-studio | 5: code-cartoon-channel, agent-qc-before-delivery, design-system-from-reference, content-money-math, ai-editing-chatcut | `1106013bdf70` |
+| angular-course-appointment-app | 3: build-for-one-real-person, agent-qc-before-delivery, agent-ops-claude-md | `55f1b68d94be` |
+| architecture-legendary | 4: build-for-one-real-person, agent-qc-before-delivery, agent-ops-claude-md, model-benchmark-known-answer | `ed70fd91dede` |
+| Basera | 4: build-for-one-real-person, guides-lead-magnet, content-money-math, agent-qc-before-delivery | `bd0fe886e129` |
+| business-engine | 6: ai-ad-sample-outreach, revision-pricing-credits, guides-lead-magnet, content-money-math, build-for-one-real-person, agent-qc-before-delivery | `9d213638eaa3` |
+| claude-ads | 5: ai-ad-sample-outreach, revision-pricing-credits, guides-lead-magnet, agent-qc-before-delivery, model-benchmark-known-answer | `bd80f992c5ae` |
+| closa-shorts-line | 6: code-cartoon-channel, agent-qc-before-delivery, design-system-from-reference, shorts-proof-of-work, content-money-math, ai-editing-chatcut | `fbbc69b36781` |
+| closa-studio | 7: code-cartoon-channel, agent-qc-before-delivery, design-system-from-reference, shorts-proof-of-work, content-money-math, ai-ad-sample-outreach, revision-pricing-credits | `2528aad32aae` |
+| content-production-playbook | 7: code-cartoon-channel, agent-qc-before-delivery, design-system-from-reference, shorts-proof-of-work, content-money-math, guides-lead-magnet, ai-editing-chatcut | `9bbc1c304e65` |
+| game-html | 2: build-for-one-real-person, agent-qc-before-delivery | `ba38f38c3d62` |
+| impact-hackathon-2026 | 5: build-for-one-real-person, guides-lead-magnet, agent-qc-before-delivery, agent-ops-claude-md, model-benchmark-known-answer | `06d443b824e5` |
+| makook-decision-intelligence | 5: build-for-one-real-person, guides-lead-magnet, agent-qc-before-delivery, agent-ops-claude-md, model-benchmark-known-answer | `79f17470435a` |
+| market_deploma | 5: ai-ad-sample-outreach, guides-lead-magnet, content-money-math, agent-qc-before-delivery, shorts-proof-of-work | `968705869be4` |
+| mepapple-admin | 2: build-for-one-real-person, agent-qc-before-delivery | `67cd505fee4c` |
+| mepapple-store | 5: build-for-one-real-person, guides-lead-magnet, ai-ad-sample-outreach, revision-pricing-credits, agent-qc-before-delivery | `150c6fa4bea3` |
+| million-dollar-trading-system | 3: agent-qc-before-delivery, agent-ops-claude-md, model-benchmark-known-answer | `9dfc99030c6b` |
+| OpenMontagemoaaz | 8: code-cartoon-channel, agent-qc-before-delivery, design-system-from-reference, shorts-proof-of-work, content-money-math, ai-editing-chatcut, model-benchmark-known-answer, agent-ops-claude-md | `0ca3deca000f` |
+| presentation-mastery | 6: design-system-from-reference, agent-qc-before-delivery, guides-lead-magnet, shorts-proof-of-work, code-cartoon-channel, content-money-math | `9c203bdcc690` |
+| production-skills | 7: code-cartoon-channel, agent-qc-before-delivery, design-system-from-reference, shorts-proof-of-work, content-money-math, ai-editing-chatcut, agent-ops-claude-md | `07331fc47f16` |
+| roast-room | 4: agent-qc-before-delivery, agent-ops-claude-md, model-benchmark-known-answer, guides-lead-magnet | `277b962aaca0` |
+| shortform-review-loop | 4: agent-qc-before-delivery, shorts-proof-of-work, content-money-math, design-system-from-reference | `3ced39bf9656` |
+| shorts-studio | 6: code-cartoon-channel, agent-qc-before-delivery, design-system-from-reference, shorts-proof-of-work, content-money-math, ai-editing-chatcut | `ea41c9770db2` |
+| stickman-studio | 5: code-cartoon-channel, agent-qc-before-delivery, design-system-from-reference, shorts-proof-of-work, content-money-math | `f19058f8f986` |
+| storytelling-explainer-video | 7: code-cartoon-channel, agent-qc-before-delivery, design-system-from-reference, shorts-proof-of-work, content-money-math, guides-lead-magnet, ai-editing-chatcut | `ff1659618af0` |
+| studio-stick-man-wow | 6: code-cartoon-channel, agent-qc-before-delivery, design-system-from-reference, shorts-proof-of-work, content-money-math, ai-editing-chatcut | `2316cac4c664` |
+| titan-growth | 5: ai-ad-sample-outreach, guides-lead-magnet, content-money-math, agent-qc-before-delivery, agent-ops-claude-md | `9faea6dc44af` |
+| titan-growth-public | 5: ai-ad-sample-outreach, guides-lead-magnet, content-money-math, agent-qc-before-delivery, agent-ops-claude-md | `f87c437a058f` |
+| titan-library | 4: agent-ops-claude-md, agent-qc-before-delivery, model-benchmark-known-answer, guides-lead-magnet | `29f3d81d8eb7` |
+| trading-masters-skills | 3: agent-qc-before-delivery, agent-ops-claude-md, model-benchmark-known-answer | `71ae89b86b2b` |
+| ui-ux-legendary | 4: design-system-from-reference, build-for-one-real-person, agent-qc-before-delivery, agent-ops-claude-md | `fd716a2695b9` |
+| unified-dashboard | 3: build-for-one-real-person, agent-qc-before-delivery, agent-ops-claude-md | `f03d2c8fe28a` |
+| viral-video-playbook | 5: code-cartoon-channel, agent-qc-before-delivery, shorts-proof-of-work, content-money-math, design-system-from-reference | `d6390c4c0b14` |
+| viral-video-system | 7: code-cartoon-channel, agent-qc-before-delivery, design-system-from-reference, shorts-proof-of-work, content-money-math, ai-editing-chatcut, model-benchmark-known-answer | `ac27165638dd` |
